@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre_completo": "Natalia Cueca",
+    "correo": "nathcueca@gmail.com",
+    "fecha_ingreso": "2025-11-25",
+    "fecha_nacimiento": "1990-12-11",
+    "cargo": "Desarrolladora",
+    "area": "TI"
+  },
+  {
+    "id": 2,
+    "nombre_completo": "Jair Arias",
+    "correo": "jair.qek@gmail.com",
+    "fecha_ingreso": "2025-09-25",
+    "fecha_nacimiento": "2008-11-25",
+    "cargo": "Analista y Desarrollador",
+    "area": "RH"
+  }
+]

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Certificado Laboral</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .content { line-height: 1.6; }
+        .footer { margin-top: 50px; text-align: right; }
+        .signature { margin-top: 80px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>CERTIFICADO LABORAL</h1>
+    </div>
+    
+    <div class="content">
+        <p>Por medio de la presente se certifica que:</p>
+        
+        <p><strong>Nombre:</strong> {{nombre_completo}}</p>
+        <p><strong>Tipo de documento:</strong> {{tipo_documento}}</p>
+        <p><strong>Número de documento:</strong> {{numero_documento}}</p>
+        <p><strong>Cargo:</strong> {{cargo}}</p>
+        <p><strong>Fecha de ingreso:</strong> {{fecha_ingreso}}</p>
+        <p><strong>Tipo de contrato:</strong> {{tipo_contrato}}</p>
+        <p><strong>Área:</strong> {{area}}</p>
+        
+        <p>El presente certificado se expide a solicitud del interesado el {{fecha_actual}}.</p>
+    </div>
+    
+    <div class="footer">
+        <p>Atentamente,</p>
+        <div class="signature">
+            <p><strong>Talento Humano</strong></p>
+            <p>Empresa XYZ S.A.S.</p>
+            <p>NIT: 900.113.592-9</p>
+        </div>
+    </div>
+</body>
+</html>
